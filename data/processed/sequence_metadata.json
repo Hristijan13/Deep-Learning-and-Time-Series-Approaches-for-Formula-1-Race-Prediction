@@ -1,0 +1,83 @@
+{
+  "sequence_features": [
+    "seq_grid",
+    "seq_positionOrder",
+    "seq_points",
+    "seq_is_dnf",
+    "seq_grid_gain",
+    "seq_quali_gap_to_pole",
+    "seq_constructor_avg_finish",
+    "seq_quali_teammate_delta"
+  ],
+  "windows": {
+    "3": {
+      "window_size": 3,
+      "num_seq_features": 8,
+      "train_shape": [
+        3267,
+        3,
+        8
+      ],
+      "val_shape": [
+        440,
+        3,
+        8
+      ],
+      "test_shape": [
+        240,
+        3,
+        8
+      ],
+      "train_valid_step_ratio": 0.9823487399244974,
+      "val_valid_step_ratio": 0.9931818181818182,
+      "test_valid_step_ratio": 0.9791666666666666,
+      "test_rookie_all_padded_rows": 2
+    },
+    "5": {
+      "window_size": 5,
+      "num_seq_features": 8,
+      "train_shape": [
+        3267,
+        5,
+        8
+      ],
+      "val_shape": [
+        440,
+        5,
+        8
+      ],
+      "test_shape": [
+        240,
+        5,
+        8
+      ],
+      "train_valid_step_ratio": 0.9740434649525559,
+      "val_valid_step_ratio": 0.990909090909091,
+      "test_valid_step_ratio": 0.9666666666666667,
+      "test_rookie_all_padded_rows": 2
+    },
+    "10": {
+      "window_size": 10,
+      "num_seq_features": 8,
+      "train_shape": [
+        3267,
+        10,
+        8
+      ],
+      "val_shape": [
+        440,
+        10,
+        8
+      ],
+      "test_shape": [
+        240,
+        10,
+        8
+      ],
+      "train_valid_step_ratio": 0.9538108356290175,
+      "val_valid_step_ratio": 0.9852272727272727,
+      "test_valid_step_ratio": 0.9354166666666667,
+      "test_rookie_all_padded_rows": 2
+    }
+  }
+}
